@@ -1,14 +1,8 @@
-# Welcome to the dropdown wiki!
-
-## my-vue-components
-
-> drop-down-components
-
-## Build Setup
+## 项目运行
 
 ``` bash
-# 进入项目目录
-cd my-vue-components/
+# clone the project vui
+git clone https://github.com/xuqiang521/vui.git
 
 # install dependencies
 npm install
@@ -23,5 +17,15 @@ npm run build
 npm run build --report
 ```
 
-For detailed explanation on how things work, checkout the [guide](http://vuejs-templates.github.io/webpack/) and [docs for vue-loader](http://vuejs.github.io/vue-loader).
 
+# Existing components
+
+- [x] [dropdown](https://github.com/xuqiang521/vui/tree/master/src/components/dropdown)
+- [x] [swiper](https://github.com/xuqiang521/vui/tree/master/src/components/swiper)
+- [x] [scroller](https://github.com/xuqiang521/vui/tree/master/src/components/scroller)
+- [x] [search](https://github.com/xuqiang521/vui/tree/master/src/components/search)
+- [x] [message](https://github.com/xuqiang521/vui/tree/master/src/components/dialog/message)
+- [x] [modal](https://github.com/xuqiang521/vui/tree/master/src/components/dialog/modal)
+- [x] [table](https://github.com/xuqiang521/vui/tree/master/src/components/table)
+- [x] [picker](https://github.com/xuqiang521/vui/tree/master/src/components/picker)
+- [x] [select](https://github.com/xuqiang521/vui/tree/master/src/components/select)
